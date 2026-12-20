@@ -1,0 +1,14 @@
+{
+  "name": "matzip-map",
+  "version": "0.1.0",
+  "description": "내 주변 맛집 지도 + 깃발 메모 + 친구 공유 (구글 지도 / TMAP)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
